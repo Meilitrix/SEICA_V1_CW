@@ -1,0 +1,6 @@
+{
+  "name": "ClearWatt — Solar Cleaning Decision Support",
+  "description": "Environmental intelligence and cleaning decision-support prototype for residential and commercial solar installations in Pakistan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
